@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Story Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<!-- Judul Kanan Atas -->
+<div class="title-box fade-in">
+    <h1>Kenapa bisa suka?</h1>
+</div>
+
+<!-- Story Box Kanan -->
+<div class="story-box fade-in">
+    <p id="storyText">
+        <strong>Ceritanya panjang tapi begini :</strong><br><br>
+        Awalnya ketika masuk smp, aku waktu kelas 7 dan 8 itu ngebosenin banget...
+    </p>
+    <button id="nextBtn">NEXT</button>
+</div>
+
+<!-- Kotak Kiri Bawah -->
+<div class="love-box fade-in">
+    
+    <div class="name-tag">
+        Oktaviana Dwi Felicia
+    </div>
+
+    <p>
+        Aku bangga banget bisa manggil kamu pacar aku, cewe aku, cewe yang paling cantik, cakep, sayang, semuanyaaa diborong, emang hebat kamuu, mandiri lagi, keren.
+    </p>
+</div>
+
+<script>
+const text1 = `
+<strong>Ceritanya panjang tapi begini :</strong><br><br>
+Awalnya ketika masuk smp, aku waktu kelas 7 dan 8 itu ngebosenin banget...
+`;
+
+const text2 = `
+Aku ga percaya dong, ak jg sering dijadiin candaan...
+`;
+
+let current = 1;
+
+document.getElementById("nextBtn").addEventListener("click", function(){
+    const story = document.getElementById("storyText");
+    story.classList.remove("fade-in");
+    void story.offsetWidth;
+
+    if(current === 1){
+        story.innerHTML = text2;
+        current = 2;
+    } else {
+        story.innerHTML = text1;
+        current = 1;
+    }
+
+    story.classList.add("fade-in");
+});
+</script>
+
+</body>
+</html>

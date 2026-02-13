@@ -1,0 +1,235 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Batasi tinggi halaman */
+html, body {
+    height: 100vh;
+    overflow: hidden; /* body tidak boleh scroll */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Container yang boleh scroll */
+.main-container {
+    height: 100vh;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+/* Background Full */
+body {
+    background: url("background.png") no-repeat center center;
+    background-size: cover;
+}
+
+/* Section */
+.section {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+/* Cover Image */
+.image-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text kiri */
+.overlay-text {
+    position: absolute;
+    top: 60px;
+    left: 80px;
+    color: white;
+}
+
+.overlay-text h1 {
+    font-size: 80px;
+    line-height: 1;
+}
+
+/* Warna */
+.journey {
+    color: #d4ff00;
+}
+
+.of {
+    color: red;
+}
+
+.u-letter {
+    color: #ffe1e1;
+}
+
+.s-letter {
+    color: #1427d7;
+}
+
+/* From 2025 kanan */
+.year-text {
+    position: absolute;
+    top: 60px;
+    right: 80px;
+    color: white;
+    font-size: 60px;
+    font-weight: 300;
+}
+
+/* Next Button */
+.next-button {
+    position: absolute;
+    bottom: 80px;
+    left: 80px;
+    padding: 15px 40px;
+    border: 2px solid white;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.next-button:hover {
+    background: white;
+    color: black;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body{
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Background */
+.background{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("intro1.png") no-repeat center center;
+    background-size: cover;
+    z-index: -1;
+}
+
+/* ============================= */
+/* TITLE BOX */
+/* ============================= */
+.title-box{
+    position: absolute;
+    right: 10%;
+    top: 10%;
+    background: rgba(110,85,110,0.6);
+    padding: 25px 60px;
+    border-radius: 30px;
+    backdrop-filter: blur(8px);
+}
+
+.title-box h1{
+    color: #c6d000;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+/* ============================= */
+/* STORY BOX */
+/* ============================= */
+.story-box{
+    position: absolute;
+    right: 8%;
+    top: 28%;
+    width: 600px;
+    height: 380px;
+    padding: 30px;
+    background: rgba(110,85,110,0.45);
+    backdrop-filter: blur(8px);
+    border-radius: 25px;
+    color: white;
+    line-height: 1.6;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* ============================= */
+/* LOVE BOX KIRI */
+/* ============================= */
+.love-box{
+    position: absolute;
+    left: 7%;
+    bottom: 12%;
+    width: 420px;
+    padding: 40px 25px 25px 25px;
+    background: rgba(110,85,110,0.55);
+    backdrop-filter: blur(8px);
+    border-radius: 30px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* Nama Oval */
+.name-tag{
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 30px;
+    border: 2px solid rgba(255,255,255,0.8);
+    border-radius: 40px;
+    background: rgba(255,255,255,0.1);
+    font-size: 18px;
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+button{
+    align-self: flex-end;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgba(255,255,255,0.85);
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: white;
+    transform: scale(1.05);
+}
+
+/* ============================= */
+/* CINEMATIC FADE */
+/* ============================= */
+.fade-in{
+    animation: fadeIn 1.4s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
